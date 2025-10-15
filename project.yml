@@ -1,9 +1,7 @@
-- name: daniel script
-  become: true
-  become_method: sudo
- 
+- name: Create a directory locally
+  hosts: localhost
   tasks:
-    - name: create file
-      ansible.builtin.file:
+    - name: Create a directory
+      file:
+        path: "./new_directory"
         state: directory
-        path: /test/
