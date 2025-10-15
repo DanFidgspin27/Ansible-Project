@@ -1,0 +1,9 @@
+- name: daniel script
+  become: true
+  become_method: sudo
+ 
+  tasks:
+    - name: create file
+      ansible.builtin.file:
+        state: directory
+        path: /test/
